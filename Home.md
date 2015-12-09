@@ -1,4 +1,4 @@
----------------------------
+===========================
 Making sulci work on Debian
 
 Install OCaml and Opam packages:
@@ -39,3 +39,5 @@ E: Cannot find findlib package erm_xml
 E: Cannot find findlib package erm_xmpp
 E: Failure("8 configuration errors")
 ```
+
+Need more ermine-born packages!
