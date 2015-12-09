@@ -1,0 +1,41 @@
+---------------------------
+Making sulci work on Debian
+
+Install OCaml and Opam packages:
+```shell
+aptitude install ocaml opam m4 libgdbm-dev
+```
+
+Initialize local Opam package repository:
+```shell
+opam init
+```
+
+Install some Opam packages:
+```shell
+opam install pcre ulex ocamlnet cryptokit json-wheel json-static sqlite3 gdb text gdm
+```
+
+Clone sulci:
+```shell
+git clone https://github.com/programming-cjr/sulci
+```
+
+Configure sulci:
+``` shell
+cd sulci
+ocaml setup.ml -configure
+```
+
+Result:
+```
+E: Cannot find findlib package erm_brainfuck
+E: Cannot find findlib package erm_dehtml
+E: Cannot find findlib package erm_logger
+E: Cannot find findlib package erm_scheduler
+E: Cannot find findlib package erm_strftime
+E: Cannot find findlib package erm_treap
+E: Cannot find findlib package erm_xml
+E: Cannot find findlib package erm_xmpp
+E: Failure("8 configuration errors")
+```
