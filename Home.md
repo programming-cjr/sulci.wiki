@@ -1,5 +1,5 @@
-===========================
 Making sulci work on Debian
+---------------------------
 
 Install OCaml and Opam packages:
 ```shell
