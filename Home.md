@@ -40,4 +40,15 @@ E: Cannot find findlib package erm_xmpp
 E: Failure("8 configuration errors")
 ```
 
-Need more ermine-born packages!
+Need more ermine-born packages! But those are not packaged in the Opam common repository. So install them manually with a bash command:
+
+```bash
+for PNAME in brainfuck dehtml logger scheduler strftime treap xml xmpp; do
+   git clone https://github.com/ermine/$PNAME;
+   cd $PNAME;
+   ocaml setup.ml -configure;
+   ocaml setup.ml -build;
+   ocaml setup.ml -install;
+   cd ..;
+done
+```
