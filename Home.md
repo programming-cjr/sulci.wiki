@@ -52,3 +52,10 @@ for PNAME in brainfuck dehtml logger scheduler strftime treap xml xmpp; do
    cd ..;
 done
 ```
+
+So now it builds:
+
+```bash
+ocaml setup.ml -configure
+ocaml setup.ml -build
+```
