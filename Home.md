@@ -21,10 +21,10 @@ Clone sulci:
 git clone https://github.com/programming-cjr/sulci
 ```
 
-Configure sulci:
+Configure sulci (hint setup.ml with Opam's bindir, otherwise it tries to install binaries to /usr/local):
 ``` shell
 cd sulci
-ocaml setup.ml -configure
+ocaml setup.ml -configure --bindir $(opam config var bin)
 ```
 
 Result:
@@ -59,3 +59,11 @@ So now it builds:
 ocaml setup.ml -configure
 ocaml setup.ml -build
 ```
+
+Install it:
+```
+$ ocaml setup.ml -install
+E: Failure("Wildcard '_build/tlds/tlds.db' doesn't match any files")
+```
+
+As for now fails with a bug.
